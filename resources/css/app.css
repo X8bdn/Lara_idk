@@ -1,0 +1,6 @@
+/* Plain CSS (the Tailwind plugin is switched off in vite.config.js). */
+
+.note-text {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
